@@ -1,5 +1,9 @@
 Welcome to the Usefull-Signs wiki!
 
+# Download
+
+Download the latest pack here https://github.com/Gamearoo-s-Development/Usefull-Signs/releases
+
 # Using A Sign
 
 Grab a sign from your innovatory
