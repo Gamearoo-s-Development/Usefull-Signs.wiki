@@ -8,7 +8,7 @@ Traffic control 1.0.0 or newer
 Download the latest pack here https://github.com/Gamearoo-s-Development/Usefull-Signs/releases
 
 # Install
-Deop it to Path to .minecrafy/tc_signpacks
+Move it to Path to .minecrafy/tc_signpacks
 
 # Using A Sign
 
