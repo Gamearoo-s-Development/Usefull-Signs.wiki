@@ -1,0 +1,33 @@
+Welcome to the Usefull-Signs wiki!
+
+# Using A Sign
+
+Grab a sign from your innovatory
+and search @usefull
+
+# Category's
+
+You can also search by the category's
+
+@usefull_other - others
+@usefull_parking - parking
+@usefull_road - road
+@uusefull_construction -Construction
+@usefull_warn - warning
+@usefull_law - law signs
+@usefull_shield - shields
+
+# Get Help
+
+[Issues](https://github.com/Gamearoo-s-Development/Usefull-Signs/issues)
+OR
+https://discord.gg/q3ycRjBG9q
+
+
+# Total Signs
+54
+
+# Credits 
+@TheEpicness9000 - Design
+@GamearooCodes - Owner/Editor/Design  
+
