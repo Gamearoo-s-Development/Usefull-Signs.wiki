@@ -20,12 +20,19 @@ and search @usefull
 You can also search by the category's
 
 @usefull_other - others
+
 @usefull_parking - parking
+
 @usefull_road - road
+
 @uusefull_construction -Construction
+
 @usefull_warn - warning
+
 @usefull_law - law signs
+
 @usefull_shield - shields
+
 
 # Get Help
 
