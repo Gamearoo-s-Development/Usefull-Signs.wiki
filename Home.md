@@ -45,7 +45,7 @@ https://discord.gg/q3ycRjBG9q
 54
 
 # Credits 
-[GamearooCodes](https://github.com/GamearooCodes) - Design
+[GamearooCodes](https://github.com/GamearooCodes) - Owner/Editor/Design 
 
-[TheEpicness9000](https://github.com/TheEpicness9000) - Owner/Editor/Design  
+[TheEpicness9000](https://github.com/TheEpicness9000) - Design
 
