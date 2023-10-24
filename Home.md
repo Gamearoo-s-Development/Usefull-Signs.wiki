@@ -2,7 +2,9 @@ Welcome to the Usefull-Signs wiki!
 
 # Requirements
 Traffic control 1.0.0 or newer
+
 or
+
 Realistic Traffic Control 
 # Download
 
