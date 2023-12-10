@@ -1,11 +1,11 @@
 Welcome to the Usefull-Signs wiki!
 
 # Requirements
-Traffic control 1.0.0 or newer
+[Traffic Control](https://www.curseforge.com/minecraft/mc-mods/traffic-control) 1.0.0 or newer
 
 or
 
-Realistic Traffic Control 
+[Realistic Traffic Control](https://www.curseforge.com/minecraft/mc-mods/realistic-traffic-control)
 # Download
 
 Download the latest pack here https://github.com/Gamearoo-s-Development/Usefull-Signs/releases
