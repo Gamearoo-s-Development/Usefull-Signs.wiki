@@ -11,7 +11,7 @@ or
 Download the latest pack here https://github.com/Gamearoo-s-Development/Usefull-Signs/releases
 
 # Install
-Move the .zip to the  Path to .minecrafy/tc_signpacks
+Move the .zip to the  Path to .minecraft/tc_signpacks
 
 # Using A Sign
 
