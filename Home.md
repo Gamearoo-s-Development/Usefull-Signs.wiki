@@ -45,7 +45,7 @@ https://discord.gg/q3ycRjBG9q
 
 
 # Total Signs
-84
+85
 
 # Credits 
 [GamearooCodes](https://github.com/GamearooCodes) - Owner/Editor/Design 
