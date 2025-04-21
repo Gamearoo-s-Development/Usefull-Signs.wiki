@@ -45,7 +45,7 @@ https://discord.gg/q3ycRjBG9q
 
 
 # Total Signs
-85
+Total of 245 Total Sign Blocks (142 Main signs) (18 MultiBlock-other) (34 Multi-block tops) (14 Multi-block middles) (37 multi block bottoms)
 
 # Credits 
 [GamearooCodes](https://github.com/GamearooCodes) - Owner/Editor/Design 
